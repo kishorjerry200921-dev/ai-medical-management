@@ -1,0 +1,21 @@
+{
+  "name": "careflow-medical-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 2009 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.5"
+  },
+  "overrides": {},
+  "devDependencies": {
+    "rollup": "npm:@rollup/wasm-node@^4.69.3"
+  }
+}
